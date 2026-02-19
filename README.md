@@ -127,7 +127,7 @@ NewsFeedSimulator/
 
 ## Screenshot Output
 
-![Program Output](images/output_screenshot1.png)
+![Program Output](images/output_screenshoot1.png)
 
 **Deskripsi Output:**
 - Program menampilkan 5 demo berbeda untuk menunjukkan fitur Coroutines dan Flow
